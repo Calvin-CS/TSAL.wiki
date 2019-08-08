@@ -1,1 +1,5 @@
 * [Bubble Sort](files/bubble_sort.mp3)
+* [Selection Sort](files/selection_sort.mp3)
+* [Insertion Sort](files/insertion_sort.mp3)
+* [Quick Sort](files/quick_sort.mp3)
+* [Parallel Merge Sort](files/merge_sort.mp3)
