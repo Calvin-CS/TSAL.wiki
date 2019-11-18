@@ -3,3 +3,5 @@
 * [Insertion Sort](files/insertion_sort.mp3)
 * [Quick Sort](files/quick_sort.mp3)
 * [Parallel Merge Sort](files/merge_sort.mp3)
+* [Producer Consumer](files/producer_consumer.mp3)
+* [Canon](files/canon.mp3)
