@@ -1,9 +1,9 @@
 [[Home]]
 
 ## Installation
-* [Linux](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeLinux.md)
-* [MacOS](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeMacOS.md)
-* [Windows](https://github.com/samuelth47/TSAL/blob/fix-mac/readmeWindows.md)
+* [Linux](https://github.com/Calvin-CS/TSAL/blob/fix-mac/readmeLinux.md)
+* [MacOS](https://github.com/Calvin-CS/TSAL/blob/fix-mac/readmeMacOS.md)
+* [Windows](https://github.com/Calvin-CS/TSAL/blob/fix-mac/readmeWindows.md)
 
 ## Basics
 * [Building programs](https://github.com/Calvin-CS/TSAL/wiki/Building-Programs)
